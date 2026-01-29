@@ -92,7 +92,7 @@ Aspiring Software Engineer | Backend & Full-Stack Developer | Open-Source Contri
 
 ---
 
-### ✨ Professional Objective
+### ✨ Objective
 
 > _“To contribute as a software engineer in building scalable, reliable, and high-impact systems.”_
 
