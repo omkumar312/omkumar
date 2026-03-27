@@ -19,7 +19,7 @@ Aspiring Software Engineer | Backend & Full-Stack Developer | Open-Source Contri
 
 > _“Focused on building scalable systems with clean and efficient code.”_
 
-- Computer Science Engineering undergraduate (B.Tech CSE, CGPA: **8.08**)  
+- Computer Science Engineering undergraduate (B.Tech CSE, CGPA: **8.14**)  
 - Open Source Contributor at **GirlScript Summer of Code (GSSoC)**  
 - Experience in **backend development, REST APIs, and full-stack applications**  
 - Hands-on exposure to **AI-powered applications** and **data analytics simulations**  
